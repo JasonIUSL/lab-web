@@ -871,7 +871,7 @@
                 year: 2026,
                 title: 'Formation Maneuvering Problem for Multi-Agent Systems Based on Local Bearing Constraints',
                 authors: 'Yong Chen; Bowen Hao; Xiaohong Nian; Zuxiang Wei; Yuan Cao; Dan Tang; Jason J. R. Liu',
-                venue: 'IEEE Transactions on Control Systems Technology (TCST)',
+                venue: 'IEEE Transactions on Control Systems Technology (<strong>TCST</strong>)',
                 doi: '',
                 pdf: ''
             },
@@ -1293,7 +1293,7 @@
                         paper.year,
                         paper.title,
                         paper.authors,
-                        paper.venue
+                        paper.venue?.replace(/<[^>]+>/g, '')
                     ].join(' ').toLowerCase();
 
                     return keywords.every(keyword => text.includes(keyword));
